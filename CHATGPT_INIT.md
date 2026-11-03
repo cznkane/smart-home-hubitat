@@ -22,6 +22,17 @@ When a Smart Home tool operation fails because of a clearly transient transport,
 
 **Do not automatically retry** an explicit safety-policy block, denied authorization, validation failure, stale hash, or other non-transient refusal. Do not alter payloads or routes to evade those protections. Report the blocker and request an authorized resolution instead. A 30-second delay does not convert a prohibited action into a permitted one.
 
+## SmartHomeMCP write safety-refusal recovery
+
+When an authorized SmartHomeMCP write is explicitly refused by ChatGPT safety checks, distinguish that refusal from connector unavailability, WebCoRE validation failure, stale-hash conflict, or transient transport error. App-specific **Allow all actions** does not override platform safety protections. A safety refusal is not proof that Hubitat, WebCoRE, the tunnel, or the VM is broken.
+
+1. Before a subsequent, independently requested write, explicitly select or @mention the SmartHomeMCP app in the same user message when supported. Keep the request narrowly scoped to the approved change, without unrelated logs, inventories, or narrative. This is normal tool selection, not permission to bypass a refusal.
+2. Retrieve current live state and follow the standard prepare, validation, hash, approval, apply, and readback gates. Preserve the full native piston-definition contract; do not substitute an unsupported diff-only apply payload.
+3. On an explicit safety refusal, **stop that write**. Do not blindly replay, mutate payloads to avoid detection, or split a blocked update solely to evade safety controls. A legitimately smaller, independently approved change may be planned for maintainability, but each intermediate state requires its own safety and verification gates.
+4. Record the exact refusal text, tool name, local timestamp/time zone, model and surface, and a redacted description of the requested change. Do not capture or share credentials or sensitive payloads.
+5. For a suspected false positive, use the blocked message's thumbs-down feedback to report a possible mistake, including a request ID if exposed. If continuing in a fresh project conversation, reinitialize from canonical Git and re-read live state before any new write; never assume the prior operation did or did not persist.
+6. Retain the separate 30-second, single-retry rule **only** for clearly transient transport, timeout, or service-availability errors after checking for possible write acceptance. It does not apply to explicit safety, authorization, validation, or stale-hash refusals.
+
 ## Mandatory next-command handoff
 
 During an active, sequential Smart Home technical workflow, **never end an assistant turn with only a status report, summary, plan, or promise of the next phase**. Always provide the **next concrete copy/paste-ready command** for the user, together with **Do / Expect / Stop if / Next**, unless the workflow is explicitly complete, the user explicitly asks to pause, or issuing a command would violate a safety/change-control prerequisite. In those exceptional cases, explicitly identify the blocker and the precise approval or evidence needed. When the user replies `go`, advance to the next step without requesting the previous expected output again. Prefer one meaningful step per turn; do not invent a command merely to satisfy this rule.
