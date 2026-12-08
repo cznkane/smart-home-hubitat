@@ -1,0 +1,4025 @@
+{
+  "o": {
+    "aps": 0,
+    "ced": 0,
+    "cto": 0,
+    "dco": 0,
+    "des": 0,
+    "ish": 0,
+    "mps": 0,
+    "pep": 0
+  },
+  "r": [],
+  "rn": false,
+  "rop": "and",
+  "s": [
+    {
+      "$": 1,
+      "a": "0",
+      "c": [
+        {
+          "$": 2,
+          "co": "changes_to",
+          "ct": "t",
+          "fs": [],
+          "lo": {
+            "a": "contact",
+            "d": [
+              ":a092a750993a7bae29e7fae13dafe2d9:",
+              ":fcc6212f13da662ff6bc758f0c491c1d:",
+              ":9fcec578f00e2bee7ef405f32f9c3c74:"
+            ],
+            "f": "l",
+            "g": "any",
+            "t": "p",
+            "vt": "string"
+          },
+          "ro": {
+            "c": "open",
+            "exp": {
+              "i": [
+                {
+                  "l": "0:3",
+                  "ok": true,
+                  "t": "string",
+                  "v": "open"
+                }
+              ],
+              "ok": true,
+              "str": "open",
+              "t": "expression"
+            },
+            "f": "l",
+            "g": "any",
+            "t": "c",
+            "vt": "enum"
+          },
+          "ro2": {
+            "g": "any",
+            "t": "c"
+          },
+          "s": true,
+          "sm": "auto",
+          "t": "condition",
+          "to": {
+            "g": "any",
+            "t": "c"
+          },
+          "to2": {
+            "g": "any",
+            "t": "c"
+          },
+          "ts": []
+        },
+        {
+          "$": 3,
+          "co": "is_any_of",
+          "ct": "c",
+          "fs": [],
+          "lo": {
+            "f": "l",
+            "g": "any",
+            "t": "v",
+            "v": "mode",
+            "vt": "string"
+          },
+          "ro": {
+            "c": [
+              ":32e164a2e42f34f83c6d5126248c9a8d:",
+              ":80ff8adc87cc6d0d790b1bb31708f282:"
+            ],
+            "exp": {
+              "i": [
+                {
+                  "l": "0:68",
+                  "ok": true,
+                  "t": "string",
+                  "v": ":32e164a2e42f34f83c6d5126248c9a8d:,:80ff8adc87cc6d0d790b1bb31708f282:"
+                }
+              ],
+              "ok": true,
+              "str": ":32e164a2e42f34f83c6d5126248c9a8d:,:80ff8adc87cc6d0d790b1bb31708f282:",
+              "t": "expression"
+            },
+            "f": "l",
+            "g": "any",
+            "t": "c",
+            "vt": "enum"
+          },
+          "ro2": {
+            "g": "any",
+            "t": "c"
+          },
+          "s": false,
+          "sm": "auto",
+          "t": "condition",
+          "to": {
+            "g": "any",
+            "t": "c"
+          },
+          "to2": {
+            "g": "any",
+            "t": "c"
+          },
+          "ts": []
+        },
+        {
+          "$": 4,
+          "co": "is_not",
+          "ct": "c",
+          "fs": [],
+          "lo": {
+            "f": "l",
+            "g": "any",
+            "t": "x",
+            "vt": "boolean",
+            "x": "overrideActive"
+          },
+          "ro": {
+            "c": "true",
+            "exp": {
+              "i": [
+                {
+                  "l": "0:3",
+                  "ok": true,
+                  "t": "string",
+                  "v": "true"
+                }
+              ],
+              "ok": true,
+              "str": "true",
+              "t": "expression"
+            },
+            "f": "l",
+            "g": "avg",
+            "t": "c",
+            "vt": "boolean"
+          },
+          "ro2": {
+            "g": "any",
+            "t": "c"
+          },
+          "sm": "auto",
+          "t": "condition",
+          "to": {
+            "g": "any",
+            "t": "c"
+          },
+          "to2": {
+            "g": "any",
+            "t": "c"
+          },
+          "ts": []
+        }
+      ],
+      "e": [],
+      "ei": [],
+      "o": "and",
+      "r": [],
+      "rop": "and",
+      "s": [
+        {
+          "$": 5,
+          "a": "0",
+          "d": [],
+          "k": [
+            {
+              "$": 6,
+              "c": "setVariable",
+              "p": [
+                {
+                  "f": "l",
+                  "g": "avg",
+                  "t": "x",
+                  "vt": "variable",
+                  "x": "overrideActive"
+                },
+                {
+                  "c": "true",
+                  "exp": {
+                    "i": [
+                      {
+                        "l": "0:3",
+                        "ok": true,
+                        "t": "string",
+                        "v": "true"
+                      }
+                    ],
+                    "ok": true,
+                    "str": "true",
+                    "t": "expression"
+                  },
+                  "f": "l",
+                  "g": "avg",
+                  "t": "c",
+                  "vt": "boolean"
+                }
+              ]
+            }
+          ],
+          "r": [],
+          "rop": "and",
+          "t": "action",
+          "tcp": "c"
+        },
+        {
+          "$": 7,
+          "a": "0",
+          "d": [],
+          "k": [
+            {
+              "$": 8,
+              "c": "setVariable",
+              "p": [
+                {
+                  "f": "l",
+                  "g": "avg",
+                  "t": "x",
+                  "vt": "variable",
+                  "x": "savedDeckStringMode"
+                },
+                {
+                  "a": "colorMode",
+                  "d": [
+                    ":e49b19dc335cab6c2fdd88e4105a6732:"
+                  ],
+                  "f": "l",
+                  "g": "any",
+                  "t": "p",
+                  "vt": "string"
+                }
+              ]
+            },
+            {
+              "$": 9,
+              "c": "setVariable",
+              "p": [
+                {
+                  "f": "l",
+                  "g": "avg",
+                  "t": "x",
+                  "vt": "variable",
+                  "x": "savedDiningKitchenMode"
+                },
+                {
+                  "a": "colorMode",
+                  "d": [
+                    ":0f2f84b7819aef1bbc9280b1486fed1a:"
+                  ],
+                  "f": "l",
+                  "g": "any",
+                  "t": "p",
+                  "vt": "string"
+                }
+              ]
+            },
+            {
+              "$": 10,
+              "c": "setVariable",
+              "p": [
+                {
+                  "f": "l",
+                  "g": "avg",
+                  "t": "x",
+                  "vt": "variable",
+                  "x": "savedLowerDeckMode"
+                },
+                {
+                  "a": "colorMode",
+                  "d": [
+                    ":4836ae1f24a9bc7be9f57ffa60a0362a:"
+                  ],
+                  "f": "l",
+                  "g": "any",
+                  "t": "p",
+                  "vt": "string"
+                }
+              ]
+            },
+            {
+              "$": 11,
+              "c": "setVariable",
+              "p": [
+                {
+                  "f": "l",
+                  "g": "avg",
+                  "t": "x",
+                  "vt": "variable",
+                  "x": "savedUpperDeckMode"
+                },
+                {
+                  "a": "colorMode",
+                  "d": [
+                    ":2e42fcba4e6268f3ebbc6c911b6ac04a:"
+                  ],
+                  "f": "l",
+                  "g": "any",
+                  "t": "p",
+                  "vt": "string"
+                }
+              ]
+            },
+            {
+              "$": 12,
+              "c": "setVariable",
+              "p": [
+                {
+                  "f": "l",
+                  "g": "avg",
+                  "t": "x",
+                  "vt": "variable",
+                  "x": "savedDeckStringHue"
+                },
+                {
+                  "a": "hue",
+                  "d": [
+                    ":e49b19dc335cab6c2fdd88e4105a6732:"
+                  ],
+                  "f": "l",
+                  "g": "any",
+                  "t": "p",
+                  "vt": "integer"
+                }
+              ]
+            },
+            {
+              "$": 13,
+              "c": "setVariable",
+              "p": [
+                {
+                  "f": "l",
+                  "g": "avg",
+                  "t": "x",
+                  "vt": "variable",
+                  "x": "savedDeckStringSaturation"
+                },
+                {
+                  "a": "saturation",
+                  "d": [
+                    ":e49b19dc335cab6c2fdd88e4105a6732:"
+                  ],
+                  "f": "l",
+                  "g": "any",
+                  "t": "p",
+                  "vt": "integer"
+                }
+              ]
+            },
+            {
+              "$": 14,
+              "c": "setVariable",
+              "p": [
+                {
+                  "f": "l",
+                  "g": "avg",
+                  "t": "x",
+                  "vt": "variable",
+                  "x": "savedDeckStringLevel"
+                },
+                {
+                  "a": "level",
+                  "d": [
+                    ":e49b19dc335cab6c2fdd88e4105a6732:"
+                  ],
+                  "f": "l",
+                  "g": "any",
+                  "t": "p",
+                  "vt": "integer"
+                }
+              ]
+            },
+            {
+              "$": 15,
+              "c": "setVariable",
+              "p": [
+                {
+                  "f": "l",
+                  "g": "avg",
+                  "t": "x",
+                  "vt": "variable",
+                  "x": "savedDiningKitchenHue"
+                },
+                {
+                  "a": "hue",
+                  "d": [
+                    ":0f2f84b7819aef1bbc9280b1486fed1a:"
+                  ],
+                  "f": "l",
+                  "g": "any",
+                  "t": "p",
+                  "vt": "integer"
+                }
+              ]
+            },
+            {
+              "$": 16,
+              "c": "setVariable",
+              "p": [
+                {
+                  "f": "l",
+                  "g": "avg",
+                  "t": "x",
+                  "vt": "variable",
+                  "x": "savedDiningKitchenSaturation"
+                },
+                {
+                  "a": "saturation",
+                  "d": [
+                    ":0f2f84b7819aef1bbc9280b1486fed1a:"
+                  ],
+                  "f": "l",
+                  "g": "any",
+                  "t": "p",
+                  "vt": "integer"
+                }
+              ]
+            },
+            {
+              "$": 17,
+              "c": "setVariable",
+              "p": [
+                {
+                  "f": "l",
+                  "g": "avg",
+                  "t": "x",
+                  "vt": "variable",
+                  "x": "savedDiningKitchenLevel"
+                },
+                {
+                  "a": "level",
+                  "d": [
+                    ":0f2f84b7819aef1bbc9280b1486fed1a:"
+                  ],
+                  "f": "l",
+                  "g": "any",
+                  "t": "p",
+                  "vt": "integer"
+                }
+              ]
+            },
+            {
+              "$": 18,
+              "c": "setVariable",
+              "p": [
+                {
+                  "f": "l",
+                  "g": "avg",
+                  "t": "x",
+                  "vt": "variable",
+                  "x": "savedLowerDeckHue"
+                },
+                {
+                  "a": "hue",
+                  "d": [
+                    ":4836ae1f24a9bc7be9f57ffa60a0362a:"
+                  ],
+                  "f": "l",
+                  "g": "any",
+                  "t": "p",
+                  "vt": "integer"
+                }
+              ]
+            },
+            {
+              "$": 19,
+              "c": "setVariable",
+              "p": [
+                {
+                  "f": "l",
+                  "g": "avg",
+                  "t": "x",
+                  "vt": "variable",
+                  "x": "savedLowerDeckSaturation"
+                },
+                {
+                  "a": "saturation",
+                  "d": [
+                    ":4836ae1f24a9bc7be9f57ffa60a0362a:"
+                  ],
+                  "f": "l",
+                  "g": "any",
+                  "t": "p",
+                  "vt": "integer"
+                }
+              ]
+            },
+            {
+              "$": 20,
+              "c": "setVariable",
+              "p": [
+                {
+                  "f": "l",
+                  "g": "avg",
+                  "t": "x",
+                  "vt": "variable",
+                  "x": "savedLowerDeckLevel"
+                },
+                {
+                  "a": "level",
+                  "d": [
+                    ":4836ae1f24a9bc7be9f57ffa60a0362a:"
+                  ],
+                  "f": "l",
+                  "g": "any",
+                  "t": "p",
+                  "vt": "integer"
+                }
+              ]
+            },
+            {
+              "$": 21,
+              "c": "setVariable",
+              "p": [
+                {
+                  "f": "l",
+                  "g": "avg",
+                  "t": "x",
+                  "vt": "variable",
+                  "x": "savedUpperDeckHue"
+                },
+                {
+                  "a": "hue",
+                  "d": [
+                    ":2e42fcba4e6268f3ebbc6c911b6ac04a:"
+                  ],
+                  "f": "l",
+                  "g": "any",
+                  "t": "p",
+                  "vt": "integer"
+                }
+              ]
+            },
+            {
+              "$": 22,
+              "c": "setVariable",
+              "p": [
+                {
+                  "f": "l",
+                  "g": "avg",
+                  "t": "x",
+                  "vt": "variable",
+                  "x": "savedUpperDeckSaturation"
+                },
+                {
+                  "a": "saturation",
+                  "d": [
+                    ":2e42fcba4e6268f3ebbc6c911b6ac04a:"
+                  ],
+                  "f": "l",
+                  "g": "any",
+                  "t": "p",
+                  "vt": "integer"
+                }
+              ]
+            },
+            {
+              "$": 23,
+              "c": "setVariable",
+              "p": [
+                {
+                  "f": "l",
+                  "g": "avg",
+                  "t": "x",
+                  "vt": "variable",
+                  "x": "savedUpperDeckLevel"
+                },
+                {
+                  "a": "level",
+                  "d": [
+                    ":2e42fcba4e6268f3ebbc6c911b6ac04a:"
+                  ],
+                  "f": "l",
+                  "g": "any",
+                  "t": "p",
+                  "vt": "integer"
+                }
+              ]
+            }
+          ],
+          "r": [],
+          "rop": "and",
+          "t": "action",
+          "tcp": "c"
+        },
+        {
+          "$": 24,
+          "a": "0",
+          "c": [
+            {
+              "$": 25,
+              "co": "is",
+              "ct": "c",
+              "fs": [],
+              "lo": {
+                "f": "l",
+                "g": "any",
+                "t": "x",
+                "vt": "string",
+                "x": "savedDeckStringMode"
+              },
+              "ro": {
+                "c": "CT",
+                "exp": {
+                  "i": [
+                    {
+                      "l": "0:1",
+                      "ok": true,
+                      "t": "string",
+                      "v": "CT"
+                    }
+                  ],
+                  "ok": true,
+                  "str": "CT",
+                  "t": "expression"
+                },
+                "f": "l",
+                "g": "any",
+                "t": "c",
+                "vt": "string"
+              },
+              "ro2": {
+                "g": "any",
+                "t": "c"
+              },
+              "sm": "auto",
+              "t": "condition",
+              "to": {
+                "g": "any",
+                "t": "c"
+              },
+              "to2": {
+                "g": "any",
+                "t": "c"
+              },
+              "ts": []
+            }
+          ],
+          "e": [
+            {
+              "$": 26,
+              "a": "0",
+              "c": [
+                {
+                  "$": 27,
+                  "co": "is",
+                  "ct": "c",
+                  "fs": [],
+                  "lo": {
+                    "f": "l",
+                    "g": "any",
+                    "t": "x",
+                    "vt": "string",
+                    "x": "savedDeckStringMode"
+                  },
+                  "ro": {
+                    "c": "RGB",
+                    "exp": {
+                      "i": [
+                        {
+                          "l": "0:2",
+                          "ok": true,
+                          "t": "string",
+                          "v": "RGB"
+                        }
+                      ],
+                      "ok": true,
+                      "str": "RGB",
+                      "t": "expression"
+                    },
+                    "f": "l",
+                    "g": "any",
+                    "t": "c",
+                    "vt": "string"
+                  },
+                  "ro2": {
+                    "g": "any",
+                    "t": "c"
+                  },
+                  "sm": "auto",
+                  "t": "condition",
+                  "to": {
+                    "g": "any",
+                    "t": "c"
+                  },
+                  "to2": {
+                    "g": "any",
+                    "t": "c"
+                  },
+                  "ts": []
+                }
+              ],
+              "e": [
+                {
+                  "$": 28,
+                  "a": "0",
+                  "d": [
+                    ":e49b19dc335cab6c2fdd88e4105a6732:"
+                  ],
+                  "k": [
+                    {
+                      "$": 29,
+                      "c": "saveStateLocally",
+                      "p": [
+                        {
+                          "c": [
+                            "level",
+                            "switch"
+                          ],
+                          "exp": {
+                            "i": [
+                              {
+                                "l": "0:11",
+                                "ok": true,
+                                "t": "string",
+                                "v": "level,switch"
+                              }
+                            ],
+                            "ok": true,
+                            "str": "level,switch",
+                            "t": "expression"
+                          },
+                          "f": "l",
+                          "g": "avg",
+                          "t": "c",
+                          "vt": "attribute"
+                        },
+                        {
+                          "c": "doorOverride",
+                          "exp": {
+                            "i": [
+                              {
+                                "l": "0:11",
+                                "ok": true,
+                                "t": "string",
+                                "v": "doorOverride"
+                              }
+                            ],
+                            "ok": true,
+                            "str": "doorOverride",
+                            "t": "expression"
+                          },
+                          "f": "l",
+                          "g": "avg",
+                          "t": "c",
+                          "vt": "string"
+                        },
+                        {
+                          "d": [],
+                          "f": "l",
+                          "g": "avg",
+                          "vt": "enum"
+                        }
+                      ]
+                    }
+                  ],
+                  "r": [],
+                  "rop": "and",
+                  "t": "action",
+                  "tcp": "c"
+                }
+              ],
+              "ei": [],
+              "o": "and",
+              "r": [],
+              "rop": "and",
+              "s": [
+                {
+                  "$": 30,
+                  "a": "0",
+                  "d": [
+                    ":e49b19dc335cab6c2fdd88e4105a6732:"
+                  ],
+                  "k": [
+                    {
+                      "$": 31,
+                      "c": "saveStateLocally",
+                      "p": [
+                        {
+                          "c": [
+                            "switch"
+                          ],
+                          "exp": {
+                            "i": [
+                              {
+                                "l": "0:5",
+                                "ok": true,
+                                "t": "string",
+                                "v": "switch"
+                              }
+                            ],
+                            "ok": true,
+                            "str": "switch",
+                            "t": "expression"
+                          },
+                          "f": "l",
+                          "g": "avg",
+                          "t": "c",
+                          "vt": "attribute"
+                        },
+                        {
+                          "c": "doorOverride",
+                          "exp": {
+                            "i": [
+                              {
+                                "l": "0:11",
+                                "ok": true,
+                                "t": "string",
+                                "v": "doorOverride"
+                              }
+                            ],
+                            "ok": true,
+                            "str": "doorOverride",
+                            "t": "expression"
+                          },
+                          "f": "l",
+                          "g": "avg",
+                          "t": "c",
+                          "vt": "string"
+                        },
+                        {
+                          "d": [],
+                          "f": "l",
+                          "g": "avg",
+                          "vt": "enum"
+                        }
+                      ]
+                    }
+                  ],
+                  "r": [],
+                  "rop": "and",
+                  "t": "action",
+                  "tcp": "c"
+                }
+              ],
+              "t": "if"
+            }
+          ],
+          "ei": [],
+          "o": "and",
+          "r": [],
+          "rop": "and",
+          "s": [
+            {
+              "$": 32,
+              "a": "0",
+              "d": [
+                ":e49b19dc335cab6c2fdd88e4105a6732:"
+              ],
+              "k": [
+                {
+                  "$": 33,
+                  "c": "saveStateLocally",
+                  "p": [
+                    {
+                      "c": [
+                        "colorTemperature",
+                        "level",
+                        "switch"
+                      ],
+                      "exp": {
+                        "i": [
+                          {
+                            "l": "0:28",
+                            "ok": true,
+                            "t": "string",
+                            "v": "colorTemperature,level,switch"
+                          }
+                        ],
+                        "ok": true,
+                        "str": "colorTemperature,level,switch",
+                        "t": "expression"
+                      },
+                      "f": "l",
+                      "g": "avg",
+                      "t": "c",
+                      "vt": "attribute"
+                    },
+                    {
+                      "c": "doorOverride",
+                      "exp": {
+                        "i": [
+                          {
+                            "l": "0:11",
+                            "ok": true,
+                            "t": "string",
+                            "v": "doorOverride"
+                          }
+                        ],
+                        "ok": true,
+                        "str": "doorOverride",
+                        "t": "expression"
+                      },
+                      "f": "l",
+                      "g": "avg",
+                      "t": "c",
+                      "vt": "string"
+                    },
+                    {
+                      "d": [],
+                      "f": "l",
+                      "g": "avg",
+                      "vt": "enum"
+                    }
+                  ]
+                }
+              ],
+              "r": [],
+              "rop": "and",
+              "t": "action",
+              "tcp": "c"
+            }
+          ],
+          "t": "if"
+        },
+        {
+          "$": 34,
+          "a": "0",
+          "c": [
+            {
+              "$": 35,
+              "co": "is",
+              "ct": "c",
+              "fs": [],
+              "lo": {
+                "f": "l",
+                "g": "any",
+                "t": "x",
+                "vt": "string",
+                "x": "savedDiningKitchenMode"
+              },
+              "ro": {
+                "c": "CT",
+                "exp": {
+                  "i": [
+                    {
+                      "l": "0:1",
+                      "ok": true,
+                      "t": "string",
+                      "v": "CT"
+                    }
+                  ],
+                  "ok": true,
+                  "str": "CT",
+                  "t": "expression"
+                },
+                "f": "l",
+                "g": "any",
+                "t": "c",
+                "vt": "string"
+              },
+              "ro2": {
+                "g": "any",
+                "t": "c"
+              },
+              "sm": "auto",
+              "t": "condition",
+              "to": {
+                "g": "any",
+                "t": "c"
+              },
+              "to2": {
+                "g": "any",
+                "t": "c"
+              },
+              "ts": []
+            }
+          ],
+          "e": [
+            {
+              "$": 36,
+              "a": "0",
+              "c": [
+                {
+                  "$": 37,
+                  "co": "is",
+                  "ct": "c",
+                  "fs": [],
+                  "lo": {
+                    "f": "l",
+                    "g": "any",
+                    "t": "x",
+                    "vt": "string",
+                    "x": "savedDiningKitchenMode"
+                  },
+                  "ro": {
+                    "c": "RGB",
+                    "exp": {
+                      "i": [
+                        {
+                          "l": "0:2",
+                          "ok": true,
+                          "t": "string",
+                          "v": "RGB"
+                        }
+                      ],
+                      "ok": true,
+                      "str": "RGB",
+                      "t": "expression"
+                    },
+                    "f": "l",
+                    "g": "any",
+                    "t": "c",
+                    "vt": "string"
+                  },
+                  "ro2": {
+                    "g": "any",
+                    "t": "c"
+                  },
+                  "sm": "auto",
+                  "t": "condition",
+                  "to": {
+                    "g": "any",
+                    "t": "c"
+                  },
+                  "to2": {
+                    "g": "any",
+                    "t": "c"
+                  },
+                  "ts": []
+                }
+              ],
+              "e": [
+                {
+                  "$": 38,
+                  "a": "0",
+                  "d": [
+                    ":0f2f84b7819aef1bbc9280b1486fed1a:"
+                  ],
+                  "k": [
+                    {
+                      "$": 39,
+                      "c": "saveStateLocally",
+                      "p": [
+                        {
+                          "c": [
+                            "level",
+                            "switch"
+                          ],
+                          "exp": {
+                            "i": [
+                              {
+                                "l": "0:11",
+                                "ok": true,
+                                "t": "string",
+                                "v": "level,switch"
+                              }
+                            ],
+                            "ok": true,
+                            "str": "level,switch",
+                            "t": "expression"
+                          },
+                          "f": "l",
+                          "g": "avg",
+                          "t": "c",
+                          "vt": "attribute"
+                        },
+                        {
+                          "c": "doorOverride",
+                          "exp": {
+                            "i": [
+                              {
+                                "l": "0:11",
+                                "ok": true,
+                                "t": "string",
+                                "v": "doorOverride"
+                              }
+                            ],
+                            "ok": true,
+                            "str": "doorOverride",
+                            "t": "expression"
+                          },
+                          "f": "l",
+                          "g": "avg",
+                          "t": "c",
+                          "vt": "string"
+                        },
+                        {
+                          "d": [],
+                          "f": "l",
+                          "g": "avg",
+                          "vt": "enum"
+                        }
+                      ]
+                    }
+                  ],
+                  "r": [],
+                  "rop": "and",
+                  "t": "action",
+                  "tcp": "c"
+                }
+              ],
+              "ei": [],
+              "o": "and",
+              "r": [],
+              "rop": "and",
+              "s": [
+                {
+                  "$": 40,
+                  "a": "0",
+                  "d": [
+                    ":0f2f84b7819aef1bbc9280b1486fed1a:"
+                  ],
+                  "k": [
+                    {
+                      "$": 41,
+                      "c": "saveStateLocally",
+                      "p": [
+                        {
+                          "c": [
+                            "switch"
+                          ],
+                          "exp": {
+                            "i": [
+                              {
+                                "l": "0:5",
+                                "ok": true,
+                                "t": "string",
+                                "v": "switch"
+                              }
+                            ],
+                            "ok": true,
+                            "str": "switch",
+                            "t": "expression"
+                          },
+                          "f": "l",
+                          "g": "avg",
+                          "t": "c",
+                          "vt": "attribute"
+                        },
+                        {
+                          "c": "doorOverride",
+                          "exp": {
+                            "i": [
+                              {
+                                "l": "0:11",
+                                "ok": true,
+                                "t": "string",
+                                "v": "doorOverride"
+                              }
+                            ],
+                            "ok": true,
+                            "str": "doorOverride",
+                            "t": "expression"
+                          },
+                          "f": "l",
+                          "g": "avg",
+                          "t": "c",
+                          "vt": "string"
+                        },
+                        {
+                          "d": [],
+                          "f": "l",
+                          "g": "avg",
+                          "vt": "enum"
+                        }
+                      ]
+                    }
+                  ],
+                  "r": [],
+                  "rop": "and",
+                  "t": "action",
+                  "tcp": "c"
+                }
+              ],
+              "t": "if"
+            }
+          ],
+          "ei": [],
+          "o": "and",
+          "r": [],
+          "rop": "and",
+          "s": [
+            {
+              "$": 42,
+              "a": "0",
+              "d": [
+                ":0f2f84b7819aef1bbc9280b1486fed1a:"
+              ],
+              "k": [
+                {
+                  "$": 43,
+                  "c": "saveStateLocally",
+                  "p": [
+                    {
+                      "c": [
+                        "colorTemperature",
+                        "level",
+                        "switch"
+                      ],
+                      "exp": {
+                        "i": [
+                          {
+                            "l": "0:28",
+                            "ok": true,
+                            "t": "string",
+                            "v": "colorTemperature,level,switch"
+                          }
+                        ],
+                        "ok": true,
+                        "str": "colorTemperature,level,switch",
+                        "t": "expression"
+                      },
+                      "f": "l",
+                      "g": "avg",
+                      "t": "c",
+                      "vt": "attribute"
+                    },
+                    {
+                      "c": "doorOverride",
+                      "exp": {
+                        "i": [
+                          {
+                            "l": "0:11",
+                            "ok": true,
+                            "t": "string",
+                            "v": "doorOverride"
+                          }
+                        ],
+                        "ok": true,
+                        "str": "doorOverride",
+                        "t": "expression"
+                      },
+                      "f": "l",
+                      "g": "avg",
+                      "t": "c",
+                      "vt": "string"
+                    },
+                    {
+                      "d": [],
+                      "f": "l",
+                      "g": "avg",
+                      "vt": "enum"
+                    }
+                  ]
+                }
+              ],
+              "r": [],
+              "rop": "and",
+              "t": "action",
+              "tcp": "c"
+            }
+          ],
+          "t": "if"
+        },
+        {
+          "$": 44,
+          "a": "0",
+          "c": [
+            {
+              "$": 45,
+              "co": "is",
+              "ct": "c",
+              "fs": [],
+              "lo": {
+                "f": "l",
+                "g": "any",
+                "t": "x",
+                "vt": "string",
+                "x": "savedLowerDeckMode"
+              },
+              "ro": {
+                "c": "CT",
+                "exp": {
+                  "i": [
+                    {
+                      "l": "0:1",
+                      "ok": true,
+                      "t": "string",
+                      "v": "CT"
+                    }
+                  ],
+                  "ok": true,
+                  "str": "CT",
+                  "t": "expression"
+                },
+                "f": "l",
+                "g": "any",
+                "t": "c",
+                "vt": "string"
+              },
+              "ro2": {
+                "g": "any",
+                "t": "c"
+              },
+              "sm": "auto",
+              "t": "condition",
+              "to": {
+                "g": "any",
+                "t": "c"
+              },
+              "to2": {
+                "g": "any",
+                "t": "c"
+              },
+              "ts": []
+            }
+          ],
+          "e": [
+            {
+              "$": 46,
+              "a": "0",
+              "c": [
+                {
+                  "$": 47,
+                  "co": "is",
+                  "ct": "c",
+                  "fs": [],
+                  "lo": {
+                    "f": "l",
+                    "g": "any",
+                    "t": "x",
+                    "vt": "string",
+                    "x": "savedLowerDeckMode"
+                  },
+                  "ro": {
+                    "c": "RGB",
+                    "exp": {
+                      "i": [
+                        {
+                          "l": "0:2",
+                          "ok": true,
+                          "t": "string",
+                          "v": "RGB"
+                        }
+                      ],
+                      "ok": true,
+                      "str": "RGB",
+                      "t": "expression"
+                    },
+                    "f": "l",
+                    "g": "any",
+                    "t": "c",
+                    "vt": "string"
+                  },
+                  "ro2": {
+                    "g": "any",
+                    "t": "c"
+                  },
+                  "sm": "auto",
+                  "t": "condition",
+                  "to": {
+                    "g": "any",
+                    "t": "c"
+                  },
+                  "to2": {
+                    "g": "any",
+                    "t": "c"
+                  },
+                  "ts": []
+                }
+              ],
+              "e": [
+                {
+                  "$": 48,
+                  "a": "0",
+                  "d": [
+                    ":4836ae1f24a9bc7be9f57ffa60a0362a:"
+                  ],
+                  "k": [
+                    {
+                      "$": 49,
+                      "c": "saveStateLocally",
+                      "p": [
+                        {
+                          "c": [
+                            "level",
+                            "switch"
+                          ],
+                          "exp": {
+                            "i": [
+                              {
+                                "l": "0:11",
+                                "ok": true,
+                                "t": "string",
+                                "v": "level,switch"
+                              }
+                            ],
+                            "ok": true,
+                            "str": "level,switch",
+                            "t": "expression"
+                          },
+                          "f": "l",
+                          "g": "avg",
+                          "t": "c",
+                          "vt": "attribute"
+                        },
+                        {
+                          "c": "doorOverride",
+                          "exp": {
+                            "i": [
+                              {
+                                "l": "0:11",
+                                "ok": true,
+                                "t": "string",
+                                "v": "doorOverride"
+                              }
+                            ],
+                            "ok": true,
+                            "str": "doorOverride",
+                            "t": "expression"
+                          },
+                          "f": "l",
+                          "g": "avg",
+                          "t": "c",
+                          "vt": "string"
+                        },
+                        {
+                          "d": [],
+                          "f": "l",
+                          "g": "avg",
+                          "vt": "enum"
+                        }
+                      ]
+                    }
+                  ],
+                  "r": [],
+                  "rop": "and",
+                  "t": "action",
+                  "tcp": "c"
+                }
+              ],
+              "ei": [],
+              "o": "and",
+              "r": [],
+              "rop": "and",
+              "s": [
+                {
+                  "$": 50,
+                  "a": "0",
+                  "d": [
+                    ":4836ae1f24a9bc7be9f57ffa60a0362a:"
+                  ],
+                  "k": [
+                    {
+                      "$": 51,
+                      "c": "saveStateLocally",
+                      "p": [
+                        {
+                          "c": [
+                            "switch"
+                          ],
+                          "exp": {
+                            "i": [
+                              {
+                                "l": "0:5",
+                                "ok": true,
+                                "t": "string",
+                                "v": "switch"
+                              }
+                            ],
+                            "ok": true,
+                            "str": "switch",
+                            "t": "expression"
+                          },
+                          "f": "l",
+                          "g": "avg",
+                          "t": "c",
+                          "vt": "attribute"
+                        },
+                        {
+                          "c": "doorOverride",
+                          "exp": {
+                            "i": [
+                              {
+                                "l": "0:11",
+                                "ok": true,
+                                "t": "string",
+                                "v": "doorOverride"
+                              }
+                            ],
+                            "ok": true,
+                            "str": "doorOverride",
+                            "t": "expression"
+                          },
+                          "f": "l",
+                          "g": "avg",
+                          "t": "c",
+                          "vt": "string"
+                        },
+                        {
+                          "d": [],
+                          "f": "l",
+                          "g": "avg",
+                          "vt": "enum"
+                        }
+                      ]
+                    }
+                  ],
+                  "r": [],
+                  "rop": "and",
+                  "t": "action",
+                  "tcp": "c"
+                }
+              ],
+              "t": "if"
+            }
+          ],
+          "ei": [],
+          "o": "and",
+          "r": [],
+          "rop": "and",
+          "s": [
+            {
+              "$": 52,
+              "a": "0",
+              "d": [
+                ":4836ae1f24a9bc7be9f57ffa60a0362a:"
+              ],
+              "k": [
+                {
+                  "$": 53,
+                  "c": "saveStateLocally",
+                  "p": [
+                    {
+                      "c": [
+                        "colorTemperature",
+                        "level",
+                        "switch"
+                      ],
+                      "exp": {
+                        "i": [
+                          {
+                            "l": "0:28",
+                            "ok": true,
+                            "t": "string",
+                            "v": "colorTemperature,level,switch"
+                          }
+                        ],
+                        "ok": true,
+                        "str": "colorTemperature,level,switch",
+                        "t": "expression"
+                      },
+                      "f": "l",
+                      "g": "avg",
+                      "t": "c",
+                      "vt": "attribute"
+                    },
+                    {
+                      "c": "doorOverride",
+                      "exp": {
+                        "i": [
+                          {
+                            "l": "0:11",
+                            "ok": true,
+                            "t": "string",
+                            "v": "doorOverride"
+                          }
+                        ],
+                        "ok": true,
+                        "str": "doorOverride",
+                        "t": "expression"
+                      },
+                      "f": "l",
+                      "g": "avg",
+                      "t": "c",
+                      "vt": "string"
+                    },
+                    {
+                      "d": [],
+                      "f": "l",
+                      "g": "avg",
+                      "vt": "enum"
+                    }
+                  ]
+                }
+              ],
+              "r": [],
+              "rop": "and",
+              "t": "action",
+              "tcp": "c"
+            }
+          ],
+          "t": "if"
+        },
+        {
+          "$": 54,
+          "a": "0",
+          "c": [
+            {
+              "$": 55,
+              "co": "is",
+              "ct": "c",
+              "fs": [],
+              "lo": {
+                "f": "l",
+                "g": "any",
+                "t": "x",
+                "vt": "string",
+                "x": "savedUpperDeckMode"
+              },
+              "ro": {
+                "c": "CT",
+                "exp": {
+                  "i": [
+                    {
+                      "l": "0:1",
+                      "ok": true,
+                      "t": "string",
+                      "v": "CT"
+                    }
+                  ],
+                  "ok": true,
+                  "str": "CT",
+                  "t": "expression"
+                },
+                "f": "l",
+                "g": "any",
+                "t": "c",
+                "vt": "string"
+              },
+              "ro2": {
+                "g": "any",
+                "t": "c"
+              },
+              "sm": "auto",
+              "t": "condition",
+              "to": {
+                "g": "any",
+                "t": "c"
+              },
+              "to2": {
+                "g": "any",
+                "t": "c"
+              },
+              "ts": []
+            }
+          ],
+          "e": [
+            {
+              "$": 56,
+              "a": "0",
+              "c": [
+                {
+                  "$": 57,
+                  "co": "is",
+                  "ct": "c",
+                  "fs": [],
+                  "lo": {
+                    "f": "l",
+                    "g": "any",
+                    "t": "x",
+                    "vt": "string",
+                    "x": "savedUpperDeckMode"
+                  },
+                  "ro": {
+                    "c": "RGB",
+                    "exp": {
+                      "i": [
+                        {
+                          "l": "0:2",
+                          "ok": true,
+                          "t": "string",
+                          "v": "RGB"
+                        }
+                      ],
+                      "ok": true,
+                      "str": "RGB",
+                      "t": "expression"
+                    },
+                    "f": "l",
+                    "g": "any",
+                    "t": "c",
+                    "vt": "string"
+                  },
+                  "ro2": {
+                    "g": "any",
+                    "t": "c"
+                  },
+                  "sm": "auto",
+                  "t": "condition",
+                  "to": {
+                    "g": "any",
+                    "t": "c"
+                  },
+                  "to2": {
+                    "g": "any",
+                    "t": "c"
+                  },
+                  "ts": []
+                }
+              ],
+              "e": [
+                {
+                  "$": 58,
+                  "a": "0",
+                  "d": [
+                    ":2e42fcba4e6268f3ebbc6c911b6ac04a:"
+                  ],
+                  "k": [
+                    {
+                      "$": 59,
+                      "c": "saveStateLocally",
+                      "p": [
+                        {
+                          "c": [
+                            "level",
+                            "switch"
+                          ],
+                          "exp": {
+                            "i": [
+                              {
+                                "l": "0:11",
+                                "ok": true,
+                                "t": "string",
+                                "v": "level,switch"
+                              }
+                            ],
+                            "ok": true,
+                            "str": "level,switch",
+                            "t": "expression"
+                          },
+                          "f": "l",
+                          "g": "avg",
+                          "t": "c",
+                          "vt": "attribute"
+                        },
+                        {
+                          "c": "doorOverride",
+                          "exp": {
+                            "i": [
+                              {
+                                "l": "0:11",
+                                "ok": true,
+                                "t": "string",
+                                "v": "doorOverride"
+                              }
+                            ],
+                            "ok": true,
+                            "str": "doorOverride",
+                            "t": "expression"
+                          },
+                          "f": "l",
+                          "g": "avg",
+                          "t": "c",
+                          "vt": "string"
+                        },
+                        {
+                          "d": [],
+                          "f": "l",
+                          "g": "avg",
+                          "vt": "enum"
+                        }
+                      ]
+                    }
+                  ],
+                  "r": [],
+                  "rop": "and",
+                  "t": "action",
+                  "tcp": "c"
+                }
+              ],
+              "ei": [],
+              "o": "and",
+              "r": [],
+              "rop": "and",
+              "s": [
+                {
+                  "$": 60,
+                  "a": "0",
+                  "d": [
+                    ":2e42fcba4e6268f3ebbc6c911b6ac04a:"
+                  ],
+                  "k": [
+                    {
+                      "$": 61,
+                      "c": "saveStateLocally",
+                      "p": [
+                        {
+                          "c": [
+                            "switch"
+                          ],
+                          "exp": {
+                            "i": [
+                              {
+                                "l": "0:5",
+                                "ok": true,
+                                "t": "string",
+                                "v": "switch"
+                              }
+                            ],
+                            "ok": true,
+                            "str": "switch",
+                            "t": "expression"
+                          },
+                          "f": "l",
+                          "g": "avg",
+                          "t": "c",
+                          "vt": "attribute"
+                        },
+                        {
+                          "c": "doorOverride",
+                          "exp": {
+                            "i": [
+                              {
+                                "l": "0:11",
+                                "ok": true,
+                                "t": "string",
+                                "v": "doorOverride"
+                              }
+                            ],
+                            "ok": true,
+                            "str": "doorOverride",
+                            "t": "expression"
+                          },
+                          "f": "l",
+                          "g": "avg",
+                          "t": "c",
+                          "vt": "string"
+                        },
+                        {
+                          "d": [],
+                          "f": "l",
+                          "g": "avg",
+                          "vt": "enum"
+                        }
+                      ]
+                    }
+                  ],
+                  "r": [],
+                  "rop": "and",
+                  "t": "action",
+                  "tcp": "c"
+                }
+              ],
+              "t": "if"
+            }
+          ],
+          "ei": [],
+          "o": "and",
+          "r": [],
+          "rop": "and",
+          "s": [
+            {
+              "$": 62,
+              "a": "0",
+              "d": [
+                ":2e42fcba4e6268f3ebbc6c911b6ac04a:"
+              ],
+              "k": [
+                {
+                  "$": 63,
+                  "c": "saveStateLocally",
+                  "p": [
+                    {
+                      "c": [
+                        "colorTemperature",
+                        "level",
+                        "switch"
+                      ],
+                      "exp": {
+                        "i": [
+                          {
+                            "l": "0:28",
+                            "ok": true,
+                            "t": "string",
+                            "v": "colorTemperature,level,switch"
+                          }
+                        ],
+                        "ok": true,
+                        "str": "colorTemperature,level,switch",
+                        "t": "expression"
+                      },
+                      "f": "l",
+                      "g": "avg",
+                      "t": "c",
+                      "vt": "attribute"
+                    },
+                    {
+                      "c": "doorOverride",
+                      "exp": {
+                        "i": [
+                          {
+                            "l": "0:11",
+                            "ok": true,
+                            "t": "string",
+                            "v": "doorOverride"
+                          }
+                        ],
+                        "ok": true,
+                        "str": "doorOverride",
+                        "t": "expression"
+                      },
+                      "f": "l",
+                      "g": "avg",
+                      "t": "c",
+                      "vt": "string"
+                    },
+                    {
+                      "d": [],
+                      "f": "l",
+                      "g": "avg",
+                      "vt": "enum"
+                    }
+                  ]
+                }
+              ],
+              "r": [],
+              "rop": "and",
+              "t": "action",
+              "tcp": "c"
+            }
+          ],
+          "t": "if"
+        },
+        {
+          "$": 64,
+          "a": "0",
+          "d": [
+            ":6318d064e592c3b838aa6ad785d201a9:"
+          ],
+          "k": [
+            {
+              "$": 65,
+              "c": "saveStateLocally",
+              "p": [
+                {
+                  "c": [
+                    "switch"
+                  ],
+                  "exp": {
+                    "i": [
+                      {
+                        "l": "0:5",
+                        "ok": true,
+                        "t": "string",
+                        "v": "switch"
+                      }
+                    ],
+                    "ok": true,
+                    "str": "switch",
+                    "t": "expression"
+                  },
+                  "f": "l",
+                  "g": "avg",
+                  "t": "c",
+                  "vt": "attribute"
+                },
+                {
+                  "c": "doorOverride",
+                  "exp": {
+                    "i": [
+                      {
+                        "l": "0:11",
+                        "ok": true,
+                        "t": "string",
+                        "v": "doorOverride"
+                      }
+                    ],
+                    "ok": true,
+                    "str": "doorOverride",
+                    "t": "expression"
+                  },
+                  "f": "l",
+                  "g": "avg",
+                  "t": "c",
+                  "vt": "string"
+                },
+                {
+                  "d": [],
+                  "f": "l",
+                  "g": "avg",
+                  "vt": "enum"
+                }
+              ]
+            }
+          ],
+          "r": [],
+          "rop": "and",
+          "t": "action",
+          "tcp": "c"
+        },
+        {
+          "$": 66,
+          "a": "0",
+          "d": [
+            ":e49b19dc335cab6c2fdd88e4105a6732:",
+            ":0f2f84b7819aef1bbc9280b1486fed1a:",
+            ":4836ae1f24a9bc7be9f57ffa60a0362a:",
+            ":2e42fcba4e6268f3ebbc6c911b6ac04a:"
+          ],
+          "k": [
+            {
+              "$": 67,
+              "c": "setColorTemperature",
+              "p": [
+                {
+                  "c": 2500,
+                  "exp": {
+                    "i": [
+                      {
+                        "l": "0:3",
+                        "ok": true,
+                        "t": "integer",
+                        "v": 2500
+                      }
+                    ],
+                    "ok": true,
+                    "str": "2500",
+                    "t": "expression"
+                  },
+                  "f": "l",
+                  "g": "avg",
+                  "t": "c",
+                  "vt": "integer"
+                },
+                {
+                  "d": [],
+                  "f": "l",
+                  "g": "avg",
+                  "vt": "enum"
+                },
+                {
+                  "d": [],
+                  "f": "l",
+                  "g": "avg",
+                  "vt": "integer"
+                },
+                {
+                  "d": [],
+                  "f": "l",
+                  "g": "avg",
+                  "vt": "decimal"
+                }
+              ]
+            },
+            {
+              "$": 68,
+              "c": "setLevel",
+              "m": [
+                ":32e164a2e42f34f83c6d5126248c9a8d:"
+              ],
+              "p": [
+                {
+                  "c": 100,
+                  "exp": {
+                    "i": [
+                      {
+                        "l": "0:2",
+                        "ok": true,
+                        "t": "integer",
+                        "v": 100
+                      }
+                    ],
+                    "ok": true,
+                    "str": "100",
+                    "t": "expression"
+                  },
+                  "f": "l",
+                  "g": "avg",
+                  "t": "c",
+                  "vt": "integer"
+                },
+                {
+                  "d": [],
+                  "f": "l",
+                  "g": "avg",
+                  "vt": "enum"
+                },
+                {
+                  "d": [],
+                  "f": "l",
+                  "g": "avg",
+                  "vt": "decimal"
+                }
+              ]
+            },
+            {
+              "$": 69,
+              "c": "setLevel",
+              "m": [
+                ":80ff8adc87cc6d0d790b1bb31708f282:"
+              ],
+              "p": [
+                {
+                  "c": 25,
+                  "exp": {
+                    "i": [
+                      {
+                        "l": "0:1",
+                        "ok": true,
+                        "t": "integer",
+                        "v": 25
+                      }
+                    ],
+                    "ok": true,
+                    "str": "25",
+                    "t": "expression"
+                  },
+                  "f": "l",
+                  "g": "avg",
+                  "t": "c",
+                  "vt": "integer"
+                },
+                {
+                  "d": [],
+                  "f": "l",
+                  "g": "avg",
+                  "vt": "enum"
+                },
+                {
+                  "d": [],
+                  "f": "l",
+                  "g": "avg",
+                  "vt": "decimal"
+                }
+              ]
+            }
+          ],
+          "r": [],
+          "rop": "and",
+          "t": "action",
+          "tcp": "c"
+        },
+        {
+          "$": 70,
+          "a": "0",
+          "d": [
+            ":6318d064e592c3b838aa6ad785d201a9:"
+          ],
+          "k": [
+            {
+              "$": 71,
+              "c": "on",
+              "p": []
+            }
+          ],
+          "r": [],
+          "rop": "and",
+          "t": "action",
+          "tcp": "c"
+        },
+        {
+          "$": 72,
+          "a": "0",
+          "d": [],
+          "k": [
+            {
+              "$": 73,
+              "c": "wait",
+              "p": [
+                {
+                  "c": 120,
+                  "exp": {
+                    "i": [
+                      {
+                        "l": "0:2",
+                        "ok": true,
+                        "t": "integer",
+                        "v": 120
+                      }
+                    ],
+                    "ok": true,
+                    "str": "120",
+                    "t": "expression"
+                  },
+                  "f": "l",
+                  "g": "avg",
+                  "t": "c",
+                  "vt": "s"
+                }
+              ]
+            }
+          ],
+          "r": [],
+          "rop": "and",
+          "t": "action",
+          "tcp": "n"
+        },
+        {
+          "$": 74,
+          "a": "0",
+          "c": [
+            {
+              "$": 75,
+              "co": "is",
+              "ct": "c",
+              "fs": [],
+              "lo": {
+                "f": "l",
+                "g": "any",
+                "t": "x",
+                "vt": "string",
+                "x": "savedDeckStringMode"
+              },
+              "ro": {
+                "c": "CT",
+                "exp": {
+                  "i": [
+                    {
+                      "l": "0:1",
+                      "ok": true,
+                      "t": "string",
+                      "v": "CT"
+                    }
+                  ],
+                  "ok": true,
+                  "str": "CT",
+                  "t": "expression"
+                },
+                "f": "l",
+                "g": "any",
+                "t": "c",
+                "vt": "string"
+              },
+              "ro2": {
+                "g": "any",
+                "t": "c"
+              },
+              "sm": "auto",
+              "t": "condition",
+              "to": {
+                "g": "any",
+                "t": "c"
+              },
+              "to2": {
+                "g": "any",
+                "t": "c"
+              },
+              "ts": []
+            }
+          ],
+          "e": [
+            {
+              "$": 76,
+              "a": "0",
+              "c": [
+                {
+                  "$": 77,
+                  "co": "is",
+                  "ct": "c",
+                  "fs": [],
+                  "lo": {
+                    "f": "l",
+                    "g": "any",
+                    "t": "x",
+                    "vt": "string",
+                    "x": "savedDeckStringMode"
+                  },
+                  "ro": {
+                    "c": "RGB",
+                    "exp": {
+                      "i": [
+                        {
+                          "l": "0:2",
+                          "ok": true,
+                          "t": "string",
+                          "v": "RGB"
+                        }
+                      ],
+                      "ok": true,
+                      "str": "RGB",
+                      "t": "expression"
+                    },
+                    "f": "l",
+                    "g": "any",
+                    "t": "c",
+                    "vt": "string"
+                  },
+                  "ro2": {
+                    "g": "any",
+                    "t": "c"
+                  },
+                  "sm": "auto",
+                  "t": "condition",
+                  "to": {
+                    "g": "any",
+                    "t": "c"
+                  },
+                  "to2": {
+                    "g": "any",
+                    "t": "c"
+                  },
+                  "ts": []
+                }
+              ],
+              "e": [
+                {
+                  "$": 78,
+                  "a": "0",
+                  "d": [
+                    ":e49b19dc335cab6c2fdd88e4105a6732:"
+                  ],
+                  "k": [
+                    {
+                      "$": 79,
+                      "c": "loadStateLocally",
+                      "p": [
+                        {
+                          "c": [
+                            "level",
+                            "switch"
+                          ],
+                          "exp": {
+                            "i": [
+                              {
+                                "l": "0:11",
+                                "ok": true,
+                                "t": "string",
+                                "v": "level,switch"
+                              }
+                            ],
+                            "ok": true,
+                            "str": "level,switch",
+                            "t": "expression"
+                          },
+                          "f": "l",
+                          "g": "avg",
+                          "t": "c",
+                          "vt": "attribute"
+                        },
+                        {
+                          "c": "doorOverride",
+                          "exp": {
+                            "i": [
+                              {
+                                "l": "0:11",
+                                "ok": true,
+                                "t": "string",
+                                "v": "doorOverride"
+                              }
+                            ],
+                            "ok": true,
+                            "str": "doorOverride",
+                            "t": "expression"
+                          },
+                          "f": "l",
+                          "g": "avg",
+                          "t": "c",
+                          "vt": "string"
+                        },
+                        {
+                          "c": "true",
+                          "exp": {
+                            "i": [
+                              {
+                                "l": "0:3",
+                                "ok": true,
+                                "t": "string",
+                                "v": "true"
+                              }
+                            ],
+                            "ok": true,
+                            "str": "true",
+                            "t": "expression"
+                          },
+                          "f": "l",
+                          "g": "avg",
+                          "t": "c",
+                          "vt": "enum"
+                        }
+                      ]
+                    }
+                  ],
+                  "r": [],
+                  "rop": "and",
+                  "t": "action",
+                  "tcp": "n"
+                }
+              ],
+              "ei": [],
+              "o": "and",
+              "r": [],
+              "rop": "and",
+              "s": [
+                {
+                  "$": 80,
+                  "a": "0",
+                  "d": [
+                    ":e49b19dc335cab6c2fdd88e4105a6732:"
+                  ],
+                  "k": [
+                    {
+                      "$": 81,
+                      "c": "setHSLColor",
+                      "p": [
+                        {
+                          "f": "l",
+                          "g": "avg",
+                          "t": "x",
+                          "vt": "integer",
+                          "x": "savedDeckStringHue"
+                        },
+                        {
+                          "f": "l",
+                          "g": "avg",
+                          "t": "x",
+                          "vt": "integer",
+                          "x": "savedDeckStringSaturation"
+                        },
+                        {
+                          "f": "l",
+                          "g": "avg",
+                          "t": "x",
+                          "vt": "integer",
+                          "x": "savedDeckStringLevel"
+                        },
+                        {
+                          "d": [],
+                          "f": "l",
+                          "g": "avg",
+                          "vt": "enum"
+                        }
+                      ]
+                    },
+                    {
+                      "$": 82,
+                      "c": "loadStateLocally",
+                      "p": [
+                        {
+                          "c": [
+                            "switch"
+                          ],
+                          "exp": {
+                            "i": [
+                              {
+                                "l": "0:5",
+                                "ok": true,
+                                "t": "string",
+                                "v": "switch"
+                              }
+                            ],
+                            "ok": true,
+                            "str": "switch",
+                            "t": "expression"
+                          },
+                          "f": "l",
+                          "g": "avg",
+                          "t": "c",
+                          "vt": "attribute"
+                        },
+                        {
+                          "c": "doorOverride",
+                          "exp": {
+                            "i": [
+                              {
+                                "l": "0:11",
+                                "ok": true,
+                                "t": "string",
+                                "v": "doorOverride"
+                              }
+                            ],
+                            "ok": true,
+                            "str": "doorOverride",
+                            "t": "expression"
+                          },
+                          "f": "l",
+                          "g": "avg",
+                          "t": "c",
+                          "vt": "string"
+                        },
+                        {
+                          "c": "true",
+                          "exp": {
+                            "i": [
+                              {
+                                "l": "0:3",
+                                "ok": true,
+                                "t": "string",
+                                "v": "true"
+                              }
+                            ],
+                            "ok": true,
+                            "str": "true",
+                            "t": "expression"
+                          },
+                          "f": "l",
+                          "g": "avg",
+                          "t": "c",
+                          "vt": "enum"
+                        }
+                      ]
+                    }
+                  ],
+                  "r": [],
+                  "rop": "and",
+                  "t": "action",
+                  "tcp": "n"
+                }
+              ],
+              "t": "if"
+            }
+          ],
+          "ei": [],
+          "o": "and",
+          "r": [],
+          "rop": "and",
+          "s": [
+            {
+              "$": 83,
+              "a": "0",
+              "d": [
+                ":e49b19dc335cab6c2fdd88e4105a6732:"
+              ],
+              "k": [
+                {
+                  "$": 84,
+                  "c": "loadStateLocally",
+                  "p": [
+                    {
+                      "c": [
+                        "colorTemperature",
+                        "level",
+                        "switch"
+                      ],
+                      "exp": {
+                        "i": [
+                          {
+                            "l": "0:28",
+                            "ok": true,
+                            "t": "string",
+                            "v": "colorTemperature,level,switch"
+                          }
+                        ],
+                        "ok": true,
+                        "str": "colorTemperature,level,switch",
+                        "t": "expression"
+                      },
+                      "f": "l",
+                      "g": "avg",
+                      "t": "c",
+                      "vt": "attribute"
+                    },
+                    {
+                      "c": "doorOverride",
+                      "exp": {
+                        "i": [
+                          {
+                            "l": "0:11",
+                            "ok": true,
+                            "t": "string",
+                            "v": "doorOverride"
+                          }
+                        ],
+                        "ok": true,
+                        "str": "doorOverride",
+                        "t": "expression"
+                      },
+                      "f": "l",
+                      "g": "avg",
+                      "t": "c",
+                      "vt": "string"
+                    },
+                    {
+                      "c": "true",
+                      "exp": {
+                        "i": [
+                          {
+                            "l": "0:3",
+                            "ok": true,
+                            "t": "string",
+                            "v": "true"
+                          }
+                        ],
+                        "ok": true,
+                        "str": "true",
+                        "t": "expression"
+                      },
+                      "f": "l",
+                      "g": "avg",
+                      "t": "c",
+                      "vt": "enum"
+                    }
+                  ]
+                }
+              ],
+              "r": [],
+              "rop": "and",
+              "t": "action",
+              "tcp": "n"
+            }
+          ],
+          "t": "if"
+        },
+        {
+          "$": 85,
+          "a": "0",
+          "c": [
+            {
+              "$": 86,
+              "co": "is",
+              "ct": "c",
+              "fs": [],
+              "lo": {
+                "f": "l",
+                "g": "any",
+                "t": "x",
+                "vt": "string",
+                "x": "savedDiningKitchenMode"
+              },
+              "ro": {
+                "c": "CT",
+                "exp": {
+                  "i": [
+                    {
+                      "l": "0:1",
+                      "ok": true,
+                      "t": "string",
+                      "v": "CT"
+                    }
+                  ],
+                  "ok": true,
+                  "str": "CT",
+                  "t": "expression"
+                },
+                "f": "l",
+                "g": "any",
+                "t": "c",
+                "vt": "string"
+              },
+              "ro2": {
+                "g": "any",
+                "t": "c"
+              },
+              "sm": "auto",
+              "t": "condition",
+              "to": {
+                "g": "any",
+                "t": "c"
+              },
+              "to2": {
+                "g": "any",
+                "t": "c"
+              },
+              "ts": []
+            }
+          ],
+          "e": [
+            {
+              "$": 87,
+              "a": "0",
+              "c": [
+                {
+                  "$": 88,
+                  "co": "is",
+                  "ct": "c",
+                  "fs": [],
+                  "lo": {
+                    "f": "l",
+                    "g": "any",
+                    "t": "x",
+                    "vt": "string",
+                    "x": "savedDiningKitchenMode"
+                  },
+                  "ro": {
+                    "c": "RGB",
+                    "exp": {
+                      "i": [
+                        {
+                          "l": "0:2",
+                          "ok": true,
+                          "t": "string",
+                          "v": "RGB"
+                        }
+                      ],
+                      "ok": true,
+                      "str": "RGB",
+                      "t": "expression"
+                    },
+                    "f": "l",
+                    "g": "any",
+                    "t": "c",
+                    "vt": "string"
+                  },
+                  "ro2": {
+                    "g": "any",
+                    "t": "c"
+                  },
+                  "sm": "auto",
+                  "t": "condition",
+                  "to": {
+                    "g": "any",
+                    "t": "c"
+                  },
+                  "to2": {
+                    "g": "any",
+                    "t": "c"
+                  },
+                  "ts": []
+                }
+              ],
+              "e": [
+                {
+                  "$": 89,
+                  "a": "0",
+                  "d": [
+                    ":0f2f84b7819aef1bbc9280b1486fed1a:"
+                  ],
+                  "k": [
+                    {
+                      "$": 90,
+                      "c": "loadStateLocally",
+                      "p": [
+                        {
+                          "c": [
+                            "level",
+                            "switch"
+                          ],
+                          "exp": {
+                            "i": [
+                              {
+                                "l": "0:11",
+                                "ok": true,
+                                "t": "string",
+                                "v": "level,switch"
+                              }
+                            ],
+                            "ok": true,
+                            "str": "level,switch",
+                            "t": "expression"
+                          },
+                          "f": "l",
+                          "g": "avg",
+                          "t": "c",
+                          "vt": "attribute"
+                        },
+                        {
+                          "c": "doorOverride",
+                          "exp": {
+                            "i": [
+                              {
+                                "l": "0:11",
+                                "ok": true,
+                                "t": "string",
+                                "v": "doorOverride"
+                              }
+                            ],
+                            "ok": true,
+                            "str": "doorOverride",
+                            "t": "expression"
+                          },
+                          "f": "l",
+                          "g": "avg",
+                          "t": "c",
+                          "vt": "string"
+                        },
+                        {
+                          "c": "true",
+                          "exp": {
+                            "i": [
+                              {
+                                "l": "0:3",
+                                "ok": true,
+                                "t": "string",
+                                "v": "true"
+                              }
+                            ],
+                            "ok": true,
+                            "str": "true",
+                            "t": "expression"
+                          },
+                          "f": "l",
+                          "g": "avg",
+                          "t": "c",
+                          "vt": "enum"
+                        }
+                      ]
+                    }
+                  ],
+                  "r": [],
+                  "rop": "and",
+                  "t": "action",
+                  "tcp": "n"
+                }
+              ],
+              "ei": [],
+              "o": "and",
+              "r": [],
+              "rop": "and",
+              "s": [
+                {
+                  "$": 91,
+                  "a": "0",
+                  "d": [
+                    ":0f2f84b7819aef1bbc9280b1486fed1a:"
+                  ],
+                  "k": [
+                    {
+                      "$": 92,
+                      "c": "setHSLColor",
+                      "p": [
+                        {
+                          "f": "l",
+                          "g": "avg",
+                          "t": "x",
+                          "vt": "integer",
+                          "x": "savedDiningKitchenHue"
+                        },
+                        {
+                          "f": "l",
+                          "g": "avg",
+                          "t": "x",
+                          "vt": "integer",
+                          "x": "savedDiningKitchenSaturation"
+                        },
+                        {
+                          "f": "l",
+                          "g": "avg",
+                          "t": "x",
+                          "vt": "integer",
+                          "x": "savedDiningKitchenLevel"
+                        },
+                        {
+                          "d": [],
+                          "f": "l",
+                          "g": "avg",
+                          "vt": "enum"
+                        }
+                      ]
+                    },
+                    {
+                      "$": 93,
+                      "c": "loadStateLocally",
+                      "p": [
+                        {
+                          "c": [
+                            "switch"
+                          ],
+                          "exp": {
+                            "i": [
+                              {
+                                "l": "0:5",
+                                "ok": true,
+                                "t": "string",
+                                "v": "switch"
+                              }
+                            ],
+                            "ok": true,
+                            "str": "switch",
+                            "t": "expression"
+                          },
+                          "f": "l",
+                          "g": "avg",
+                          "t": "c",
+                          "vt": "attribute"
+                        },
+                        {
+                          "c": "doorOverride",
+                          "exp": {
+                            "i": [
+                              {
+                                "l": "0:11",
+                                "ok": true,
+                                "t": "string",
+                                "v": "doorOverride"
+                              }
+                            ],
+                            "ok": true,
+                            "str": "doorOverride",
+                            "t": "expression"
+                          },
+                          "f": "l",
+                          "g": "avg",
+                          "t": "c",
+                          "vt": "string"
+                        },
+                        {
+                          "c": "true",
+                          "exp": {
+                            "i": [
+                              {
+                                "l": "0:3",
+                                "ok": true,
+                                "t": "string",
+                                "v": "true"
+                              }
+                            ],
+                            "ok": true,
+                            "str": "true",
+                            "t": "expression"
+                          },
+                          "f": "l",
+                          "g": "avg",
+                          "t": "c",
+                          "vt": "enum"
+                        }
+                      ]
+                    }
+                  ],
+                  "r": [],
+                  "rop": "and",
+                  "t": "action",
+                  "tcp": "n"
+                }
+              ],
+              "t": "if"
+            }
+          ],
+          "ei": [],
+          "o": "and",
+          "r": [],
+          "rop": "and",
+          "s": [
+            {
+              "$": 94,
+              "a": "0",
+              "d": [
+                ":0f2f84b7819aef1bbc9280b1486fed1a:"
+              ],
+              "k": [
+                {
+                  "$": 95,
+                  "c": "loadStateLocally",
+                  "p": [
+                    {
+                      "c": [
+                        "colorTemperature",
+                        "level",
+                        "switch"
+                      ],
+                      "exp": {
+                        "i": [
+                          {
+                            "l": "0:28",
+                            "ok": true,
+                            "t": "string",
+                            "v": "colorTemperature,level,switch"
+                          }
+                        ],
+                        "ok": true,
+                        "str": "colorTemperature,level,switch",
+                        "t": "expression"
+                      },
+                      "f": "l",
+                      "g": "avg",
+                      "t": "c",
+                      "vt": "attribute"
+                    },
+                    {
+                      "c": "doorOverride",
+                      "exp": {
+                        "i": [
+                          {
+                            "l": "0:11",
+                            "ok": true,
+                            "t": "string",
+                            "v": "doorOverride"
+                          }
+                        ],
+                        "ok": true,
+                        "str": "doorOverride",
+                        "t": "expression"
+                      },
+                      "f": "l",
+                      "g": "avg",
+                      "t": "c",
+                      "vt": "string"
+                    },
+                    {
+                      "c": "true",
+                      "exp": {
+                        "i": [
+                          {
+                            "l": "0:3",
+                            "ok": true,
+                            "t": "string",
+                            "v": "true"
+                          }
+                        ],
+                        "ok": true,
+                        "str": "true",
+                        "t": "expression"
+                      },
+                      "f": "l",
+                      "g": "avg",
+                      "t": "c",
+                      "vt": "enum"
+                    }
+                  ]
+                }
+              ],
+              "r": [],
+              "rop": "and",
+              "t": "action",
+              "tcp": "n"
+            }
+          ],
+          "t": "if"
+        },
+        {
+          "$": 96,
+          "a": "0",
+          "c": [
+            {
+              "$": 97,
+              "co": "is",
+              "ct": "c",
+              "fs": [],
+              "lo": {
+                "f": "l",
+                "g": "any",
+                "t": "x",
+                "vt": "string",
+                "x": "savedLowerDeckMode"
+              },
+              "ro": {
+                "c": "CT",
+                "exp": {
+                  "i": [
+                    {
+                      "l": "0:1",
+                      "ok": true,
+                      "t": "string",
+                      "v": "CT"
+                    }
+                  ],
+                  "ok": true,
+                  "str": "CT",
+                  "t": "expression"
+                },
+                "f": "l",
+                "g": "any",
+                "t": "c",
+                "vt": "string"
+              },
+              "ro2": {
+                "g": "any",
+                "t": "c"
+              },
+              "sm": "auto",
+              "t": "condition",
+              "to": {
+                "g": "any",
+                "t": "c"
+              },
+              "to2": {
+                "g": "any",
+                "t": "c"
+              },
+              "ts": []
+            }
+          ],
+          "e": [
+            {
+              "$": 98,
+              "a": "0",
+              "c": [
+                {
+                  "$": 99,
+                  "co": "is",
+                  "ct": "c",
+                  "fs": [],
+                  "lo": {
+                    "f": "l",
+                    "g": "any",
+                    "t": "x",
+                    "vt": "string",
+                    "x": "savedLowerDeckMode"
+                  },
+                  "ro": {
+                    "c": "RGB",
+                    "exp": {
+                      "i": [
+                        {
+                          "l": "0:2",
+                          "ok": true,
+                          "t": "string",
+                          "v": "RGB"
+                        }
+                      ],
+                      "ok": true,
+                      "str": "RGB",
+                      "t": "expression"
+                    },
+                    "f": "l",
+                    "g": "any",
+                    "t": "c",
+                    "vt": "string"
+                  },
+                  "ro2": {
+                    "g": "any",
+                    "t": "c"
+                  },
+                  "sm": "auto",
+                  "t": "condition",
+                  "to": {
+                    "g": "any",
+                    "t": "c"
+                  },
+                  "to2": {
+                    "g": "any",
+                    "t": "c"
+                  },
+                  "ts": []
+                }
+              ],
+              "e": [
+                {
+                  "$": 100,
+                  "a": "0",
+                  "d": [
+                    ":4836ae1f24a9bc7be9f57ffa60a0362a:"
+                  ],
+                  "k": [
+                    {
+                      "$": 101,
+                      "c": "loadStateLocally",
+                      "p": [
+                        {
+                          "c": [
+                            "level",
+                            "switch"
+                          ],
+                          "exp": {
+                            "i": [
+                              {
+                                "l": "0:11",
+                                "ok": true,
+                                "t": "string",
+                                "v": "level,switch"
+                              }
+                            ],
+                            "ok": true,
+                            "str": "level,switch",
+                            "t": "expression"
+                          },
+                          "f": "l",
+                          "g": "avg",
+                          "t": "c",
+                          "vt": "attribute"
+                        },
+                        {
+                          "c": "doorOverride",
+                          "exp": {
+                            "i": [
+                              {
+                                "l": "0:11",
+                                "ok": true,
+                                "t": "string",
+                                "v": "doorOverride"
+                              }
+                            ],
+                            "ok": true,
+                            "str": "doorOverride",
+                            "t": "expression"
+                          },
+                          "f": "l",
+                          "g": "avg",
+                          "t": "c",
+                          "vt": "string"
+                        },
+                        {
+                          "c": "true",
+                          "exp": {
+                            "i": [
+                              {
+                                "l": "0:3",
+                                "ok": true,
+                                "t": "string",
+                                "v": "true"
+                              }
+                            ],
+                            "ok": true,
+                            "str": "true",
+                            "t": "expression"
+                          },
+                          "f": "l",
+                          "g": "avg",
+                          "t": "c",
+                          "vt": "enum"
+                        }
+                      ]
+                    }
+                  ],
+                  "r": [],
+                  "rop": "and",
+                  "t": "action",
+                  "tcp": "n"
+                }
+              ],
+              "ei": [],
+              "o": "and",
+              "r": [],
+              "rop": "and",
+              "s": [
+                {
+                  "$": 102,
+                  "a": "0",
+                  "d": [
+                    ":4836ae1f24a9bc7be9f57ffa60a0362a:"
+                  ],
+                  "k": [
+                    {
+                      "$": 103,
+                      "c": "setHSLColor",
+                      "p": [
+                        {
+                          "f": "l",
+                          "g": "avg",
+                          "t": "x",
+                          "vt": "integer",
+                          "x": "savedLowerDeckHue"
+                        },
+                        {
+                          "f": "l",
+                          "g": "avg",
+                          "t": "x",
+                          "vt": "integer",
+                          "x": "savedLowerDeckSaturation"
+                        },
+                        {
+                          "f": "l",
+                          "g": "avg",
+                          "t": "x",
+                          "vt": "integer",
+                          "x": "savedLowerDeckLevel"
+                        },
+                        {
+                          "d": [],
+                          "f": "l",
+                          "g": "avg",
+                          "vt": "enum"
+                        }
+                      ]
+                    },
+                    {
+                      "$": 104,
+                      "c": "loadStateLocally",
+                      "p": [
+                        {
+                          "c": [
+                            "switch"
+                          ],
+                          "exp": {
+                            "i": [
+                              {
+                                "l": "0:5",
+                                "ok": true,
+                                "t": "string",
+                                "v": "switch"
+                              }
+                            ],
+                            "ok": true,
+                            "str": "switch",
+                            "t": "expression"
+                          },
+                          "f": "l",
+                          "g": "avg",
+                          "t": "c",
+                          "vt": "attribute"
+                        },
+                        {
+                          "c": "doorOverride",
+                          "exp": {
+                            "i": [
+                              {
+                                "l": "0:11",
+                                "ok": true,
+                                "t": "string",
+                                "v": "doorOverride"
+                              }
+                            ],
+                            "ok": true,
+                            "str": "doorOverride",
+                            "t": "expression"
+                          },
+                          "f": "l",
+                          "g": "avg",
+                          "t": "c",
+                          "vt": "string"
+                        },
+                        {
+                          "c": "true",
+                          "exp": {
+                            "i": [
+                              {
+                                "l": "0:3",
+                                "ok": true,
+                                "t": "string",
+                                "v": "true"
+                              }
+                            ],
+                            "ok": true,
+                            "str": "true",
+                            "t": "expression"
+                          },
+                          "f": "l",
+                          "g": "avg",
+                          "t": "c",
+                          "vt": "enum"
+                        }
+                      ]
+                    }
+                  ],
+                  "r": [],
+                  "rop": "and",
+                  "t": "action",
+                  "tcp": "n"
+                }
+              ],
+              "t": "if"
+            }
+          ],
+          "ei": [],
+          "o": "and",
+          "r": [],
+          "rop": "and",
+          "s": [
+            {
+              "$": 105,
+              "a": "0",
+              "d": [
+                ":4836ae1f24a9bc7be9f57ffa60a0362a:"
+              ],
+              "k": [
+                {
+                  "$": 106,
+                  "c": "loadStateLocally",
+                  "p": [
+                    {
+                      "c": [
+                        "colorTemperature",
+                        "level",
+                        "switch"
+                      ],
+                      "exp": {
+                        "i": [
+                          {
+                            "l": "0:28",
+                            "ok": true,
+                            "t": "string",
+                            "v": "colorTemperature,level,switch"
+                          }
+                        ],
+                        "ok": true,
+                        "str": "colorTemperature,level,switch",
+                        "t": "expression"
+                      },
+                      "f": "l",
+                      "g": "avg",
+                      "t": "c",
+                      "vt": "attribute"
+                    },
+                    {
+                      "c": "doorOverride",
+                      "exp": {
+                        "i": [
+                          {
+                            "l": "0:11",
+                            "ok": true,
+                            "t": "string",
+                            "v": "doorOverride"
+                          }
+                        ],
+                        "ok": true,
+                        "str": "doorOverride",
+                        "t": "expression"
+                      },
+                      "f": "l",
+                      "g": "avg",
+                      "t": "c",
+                      "vt": "string"
+                    },
+                    {
+                      "c": "true",
+                      "exp": {
+                        "i": [
+                          {
+                            "l": "0:3",
+                            "ok": true,
+                            "t": "string",
+                            "v": "true"
+                          }
+                        ],
+                        "ok": true,
+                        "str": "true",
+                        "t": "expression"
+                      },
+                      "f": "l",
+                      "g": "avg",
+                      "t": "c",
+                      "vt": "enum"
+                    }
+                  ]
+                }
+              ],
+              "r": [],
+              "rop": "and",
+              "t": "action",
+              "tcp": "n"
+            }
+          ],
+          "t": "if"
+        },
+        {
+          "$": 107,
+          "a": "0",
+          "c": [
+            {
+              "$": 108,
+              "co": "is",
+              "ct": "c",
+              "fs": [],
+              "lo": {
+                "f": "l",
+                "g": "any",
+                "t": "x",
+                "vt": "string",
+                "x": "savedUpperDeckMode"
+              },
+              "ro": {
+                "c": "CT",
+                "exp": {
+                  "i": [
+                    {
+                      "l": "0:1",
+                      "ok": true,
+                      "t": "string",
+                      "v": "CT"
+                    }
+                  ],
+                  "ok": true,
+                  "str": "CT",
+                  "t": "expression"
+                },
+                "f": "l",
+                "g": "any",
+                "t": "c",
+                "vt": "string"
+              },
+              "ro2": {
+                "g": "any",
+                "t": "c"
+              },
+              "sm": "auto",
+              "t": "condition",
+              "to": {
+                "g": "any",
+                "t": "c"
+              },
+              "to2": {
+                "g": "any",
+                "t": "c"
+              },
+              "ts": []
+            }
+          ],
+          "e": [
+            {
+              "$": 109,
+              "a": "0",
+              "c": [
+                {
+                  "$": 110,
+                  "co": "is",
+                  "ct": "c",
+                  "fs": [],
+                  "lo": {
+                    "f": "l",
+                    "g": "any",
+                    "t": "x",
+                    "vt": "string",
+                    "x": "savedUpperDeckMode"
+                  },
+                  "ro": {
+                    "c": "RGB",
+                    "exp": {
+                      "i": [
+                        {
+                          "l": "0:2",
+                          "ok": true,
+                          "t": "string",
+                          "v": "RGB"
+                        }
+                      ],
+                      "ok": true,
+                      "str": "RGB",
+                      "t": "expression"
+                    },
+                    "f": "l",
+                    "g": "any",
+                    "t": "c",
+                    "vt": "string"
+                  },
+                  "ro2": {
+                    "g": "any",
+                    "t": "c"
+                  },
+                  "sm": "auto",
+                  "t": "condition",
+                  "to": {
+                    "g": "any",
+                    "t": "c"
+                  },
+                  "to2": {
+                    "g": "any",
+                    "t": "c"
+                  },
+                  "ts": []
+                }
+              ],
+              "e": [
+                {
+                  "$": 111,
+                  "a": "0",
+                  "d": [
+                    ":2e42fcba4e6268f3ebbc6c911b6ac04a:"
+                  ],
+                  "k": [
+                    {
+                      "$": 112,
+                      "c": "loadStateLocally",
+                      "p": [
+                        {
+                          "c": [
+                            "level",
+                            "switch"
+                          ],
+                          "exp": {
+                            "i": [
+                              {
+                                "l": "0:11",
+                                "ok": true,
+                                "t": "string",
+                                "v": "level,switch"
+                              }
+                            ],
+                            "ok": true,
+                            "str": "level,switch",
+                            "t": "expression"
+                          },
+                          "f": "l",
+                          "g": "avg",
+                          "t": "c",
+                          "vt": "attribute"
+                        },
+                        {
+                          "c": "doorOverride",
+                          "exp": {
+                            "i": [
+                              {
+                                "l": "0:11",
+                                "ok": true,
+                                "t": "string",
+                                "v": "doorOverride"
+                              }
+                            ],
+                            "ok": true,
+                            "str": "doorOverride",
+                            "t": "expression"
+                          },
+                          "f": "l",
+                          "g": "avg",
+                          "t": "c",
+                          "vt": "string"
+                        },
+                        {
+                          "c": "true",
+                          "exp": {
+                            "i": [
+                              {
+                                "l": "0:3",
+                                "ok": true,
+                                "t": "string",
+                                "v": "true"
+                              }
+                            ],
+                            "ok": true,
+                            "str": "true",
+                            "t": "expression"
+                          },
+                          "f": "l",
+                          "g": "avg",
+                          "t": "c",
+                          "vt": "enum"
+                        }
+                      ]
+                    }
+                  ],
+                  "r": [],
+                  "rop": "and",
+                  "t": "action",
+                  "tcp": "n"
+                }
+              ],
+              "ei": [],
+              "o": "and",
+              "r": [],
+              "rop": "and",
+              "s": [
+                {
+                  "$": 113,
+                  "a": "0",
+                  "d": [
+                    ":2e42fcba4e6268f3ebbc6c911b6ac04a:"
+                  ],
+                  "k": [
+                    {
+                      "$": 114,
+                      "c": "setHSLColor",
+                      "p": [
+                        {
+                          "f": "l",
+                          "g": "avg",
+                          "t": "x",
+                          "vt": "integer",
+                          "x": "savedUpperDeckHue"
+                        },
+                        {
+                          "f": "l",
+                          "g": "avg",
+                          "t": "x",
+                          "vt": "integer",
+                          "x": "savedUpperDeckSaturation"
+                        },
+                        {
+                          "f": "l",
+                          "g": "avg",
+                          "t": "x",
+                          "vt": "integer",
+                          "x": "savedUpperDeckLevel"
+                        },
+                        {
+                          "d": [],
+                          "f": "l",
+                          "g": "avg",
+                          "vt": "enum"
+                        }
+                      ]
+                    },
+                    {
+                      "$": 115,
+                      "c": "loadStateLocally",
+                      "p": [
+                        {
+                          "c": [
+                            "switch"
+                          ],
+                          "exp": {
+                            "i": [
+                              {
+                                "l": "0:5",
+                                "ok": true,
+                                "t": "string",
+                                "v": "switch"
+                              }
+                            ],
+                            "ok": true,
+                            "str": "switch",
+                            "t": "expression"
+                          },
+                          "f": "l",
+                          "g": "avg",
+                          "t": "c",
+                          "vt": "attribute"
+                        },
+                        {
+                          "c": "doorOverride",
+                          "exp": {
+                            "i": [
+                              {
+                                "l": "0:11",
+                                "ok": true,
+                                "t": "string",
+                                "v": "doorOverride"
+                              }
+                            ],
+                            "ok": true,
+                            "str": "doorOverride",
+                            "t": "expression"
+                          },
+                          "f": "l",
+                          "g": "avg",
+                          "t": "c",
+                          "vt": "string"
+                        },
+                        {
+                          "c": "true",
+                          "exp": {
+                            "i": [
+                              {
+                                "l": "0:3",
+                                "ok": true,
+                                "t": "string",
+                                "v": "true"
+                              }
+                            ],
+                            "ok": true,
+                            "str": "true",
+                            "t": "expression"
+                          },
+                          "f": "l",
+                          "g": "avg",
+                          "t": "c",
+                          "vt": "enum"
+                        }
+                      ]
+                    }
+                  ],
+                  "r": [],
+                  "rop": "and",
+                  "t": "action",
+                  "tcp": "n"
+                }
+              ],
+              "t": "if"
+            }
+          ],
+          "ei": [],
+          "o": "and",
+          "r": [],
+          "rop": "and",
+          "s": [
+            {
+              "$": 116,
+              "a": "0",
+              "d": [
+                ":2e42fcba4e6268f3ebbc6c911b6ac04a:"
+              ],
+              "k": [
+                {
+                  "$": 117,
+                  "c": "loadStateLocally",
+                  "p": [
+                    {
+                      "c": [
+                        "colorTemperature",
+                        "level",
+                        "switch"
+                      ],
+                      "exp": {
+                        "i": [
+                          {
+                            "l": "0:28",
+                            "ok": true,
+                            "t": "string",
+                            "v": "colorTemperature,level,switch"
+                          }
+                        ],
+                        "ok": true,
+                        "str": "colorTemperature,level,switch",
+                        "t": "expression"
+                      },
+                      "f": "l",
+                      "g": "avg",
+                      "t": "c",
+                      "vt": "attribute"
+                    },
+                    {
+                      "c": "doorOverride",
+                      "exp": {
+                        "i": [
+                          {
+                            "l": "0:11",
+                            "ok": true,
+                            "t": "string",
+                            "v": "doorOverride"
+                          }
+                        ],
+                        "ok": true,
+                        "str": "doorOverride",
+                        "t": "expression"
+                      },
+                      "f": "l",
+                      "g": "avg",
+                      "t": "c",
+                      "vt": "string"
+                    },
+                    {
+                      "c": "true",
+                      "exp": {
+                        "i": [
+                          {
+                            "l": "0:3",
+                            "ok": true,
+                            "t": "string",
+                            "v": "true"
+                          }
+                        ],
+                        "ok": true,
+                        "str": "true",
+                        "t": "expression"
+                      },
+                      "f": "l",
+                      "g": "avg",
+                      "t": "c",
+                      "vt": "enum"
+                    }
+                  ]
+                }
+              ],
+              "r": [],
+              "rop": "and",
+              "t": "action",
+              "tcp": "n"
+            }
+          ],
+          "t": "if"
+        },
+        {
+          "$": 118,
+          "a": "0",
+          "d": [
+            ":6318d064e592c3b838aa6ad785d201a9:"
+          ],
+          "k": [
+            {
+              "$": 119,
+              "c": "loadStateLocally",
+              "p": [
+                {
+                  "c": [
+                    "switch"
+                  ],
+                  "exp": {
+                    "i": [
+                      {
+                        "l": "0:5",
+                        "ok": true,
+                        "t": "string",
+                        "v": "switch"
+                      }
+                    ],
+                    "ok": true,
+                    "str": "switch",
+                    "t": "expression"
+                  },
+                  "f": "l",
+                  "g": "avg",
+                  "t": "c",
+                  "vt": "attribute"
+                },
+                {
+                  "c": "doorOverride",
+                  "exp": {
+                    "i": [
+                      {
+                        "l": "0:11",
+                        "ok": true,
+                        "t": "string",
+                        "v": "doorOverride"
+                      }
+                    ],
+                    "ok": true,
+                    "str": "doorOverride",
+                    "t": "expression"
+                  },
+                  "f": "l",
+                  "g": "avg",
+                  "t": "c",
+                  "vt": "string"
+                },
+                {
+                  "c": "true",
+                  "exp": {
+                    "i": [
+                      {
+                        "l": "0:3",
+                        "ok": true,
+                        "t": "string",
+                        "v": "true"
+                      }
+                    ],
+                    "ok": true,
+                    "str": "true",
+                    "t": "expression"
+                  },
+                  "f": "l",
+                  "g": "avg",
+                  "t": "c",
+                  "vt": "enum"
+                }
+              ]
+            }
+          ],
+          "r": [],
+          "rop": "and",
+          "t": "action",
+          "tcp": "n"
+        },
+        {
+          "$": 120,
+          "a": "0",
+          "d": [],
+          "k": [
+            {
+              "$": 121,
+              "c": "setVariable",
+              "p": [
+                {
+                  "f": "l",
+                  "g": "avg",
+                  "t": "x",
+                  "vt": "variable",
+                  "x": "overrideActive"
+                },
+                {
+                  "c": "false",
+                  "exp": {
+                    "i": [
+                      {
+                        "l": "0:4",
+                        "ok": true,
+                        "t": "string",
+                        "v": "false"
+                      }
+                    ],
+                    "ok": true,
+                    "str": "false",
+                    "t": "expression"
+                  },
+                  "f": "l",
+                  "g": "avg",
+                  "t": "c",
+                  "vt": "boolean"
+                }
+              ]
+            }
+          ],
+          "r": [],
+          "rop": "and",
+          "t": "action",
+          "tcp": "n"
+        }
+      ],
+      "t": "if"
+    }
+  ],
+  "v": [
+    {
+      "a": "d",
+      "n": "overrideActive",
+      "t": "boolean"
+    },
+    {
+      "a": "d",
+      "n": "savedDeckStringMode",
+      "t": "string"
+    },
+    {
+      "a": "d",
+      "n": "savedDiningKitchenMode",
+      "t": "string"
+    },
+    {
+      "a": "d",
+      "n": "savedLowerDeckMode",
+      "t": "string"
+    },
+    {
+      "a": "d",
+      "n": "savedUpperDeckMode",
+      "t": "string"
+    },
+    {
+      "a": "d",
+      "n": "savedDeckStringHue",
+      "t": "integer"
+    },
+    {
+      "a": "d",
+      "n": "savedDeckStringSaturation",
+      "t": "integer"
+    },
+    {
+      "a": "d",
+      "n": "savedDeckStringLevel",
+      "t": "integer"
+    },
+    {
+      "a": "d",
+      "n": "savedDiningKitchenHue",
+      "t": "integer"
+    },
+    {
+      "a": "d",
+      "n": "savedDiningKitchenSaturation",
+      "t": "integer"
+    },
+    {
+      "a": "d",
+      "n": "savedDiningKitchenLevel",
+      "t": "integer"
+    },
+    {
+      "a": "d",
+      "n": "savedLowerDeckHue",
+      "t": "integer"
+    },
+    {
+      "a": "d",
+      "n": "savedLowerDeckSaturation",
+      "t": "integer"
+    },
+    {
+      "a": "d",
+      "n": "savedLowerDeckLevel",
+      "t": "integer"
+    },
+    {
+      "a": "d",
+      "n": "savedUpperDeckHue",
+      "t": "integer"
+    },
+    {
+      "a": "d",
+      "n": "savedUpperDeckSaturation",
+      "t": "integer"
+    },
+    {
+      "a": "d",
+      "n": "savedUpperDeckLevel",
+      "t": "integer"
+    }
+  ],
+  "z": ""
+}
