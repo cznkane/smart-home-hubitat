@@ -1,5 +1,16 @@
 # Door Lights V2
 
+## Live implementation recorded 2026-12-08
+
+DoorLights build 18, import `0xia`, was saved and independently verified active at 8:47 a.m. CST. It supersedes build 17 as the current saved implementation. The original V2 field-test record follows below.
+
+- The original three door-opening triggers start an override only in Evening or Night. The illuminance gate and daily restoration trigger were removed.
+- All five devices are captured before commands dispatch. G-DiningKitchen, UpperDeck, LowerDeck, and DeckString receive 2500 K and 100% in Evening or 25% in Night. L-Flood receives switch on.
+- A single 120-second wait uses Never cancel tasks. The override lock rejects further door events until restoration finishes. Restoration does not depend on house mode and clears the local snapshot entries before releasing the lock. Each color device selects one CT or RGB restoration path based on its own captured mode. L-Flood restores its captured switch state.
+- SmartHomeMCP validated the native definition and the 29-chunk transport plan. The approved payload hash was `b48a7848efa4c4fda6a46d20892fd11ffd8fe454a6789bbdda01930fc2d4ade7`. Independent readback matched body fingerprint v2 `143ace737ef5e36102042404f029c3e0aee1f7673a1e2e17a3db23530716cf2b` on its first attempt.
+- [Verified build 18](../pistons/DoorLights/build-18.json) and [build 17 rollback definition](../pistons/DoorLights/build-17.json) are versioned native bodies. The pre-change remote hash was `2fbe595cfbe171d715d96b0dfe4f61a7f00bce898ea44d9477bc5c69c7c47ff4`. Rollback requires a new preparation against current live state, hash-bound approval, save, and readback.
+- Field verification remains open under #16. Observe a normal door-opening cycle, a repeated opening within the window, and restoration after an intervening mode change. Verify CT, RGB, brightness and switch restoration on the lights and switch restoration on L-Flood. No manual piston execution or device tests were performed.
+
 **Status:** Active field-test design record  
 **Last reconciled:** 2026-10-07  
 **Platform:** Hubitat + WebCoRE  
